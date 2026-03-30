@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Typing Test V1</title>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1 id="mainer">typing test</h1>
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="label">chars</span>
+                    <span id="displayTime" class="value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">time</span>
+                    <span id="haha" class="value">0s</span>
+                </div>
+                <div class="stat-item">
+                    <span class="label">accuracy</span>
+                    <span id="correctChars" class="value">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="typing-area">
+            <input type="text" id="field" autocomplete="off" autofocus>
+            <div id="copyThis" class="text-display"></div>
+        </div>
+        
+        <div class="footer">
+            <p>Press <span class="key">Enter</span> to finish and see results</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
